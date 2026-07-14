@@ -1,0 +1,14 @@
+streamlit>=1.47.0
+pandas
+numpy
+plotly
+requests
+pillow
+python-dotenv
+groq
+google-generativeai
+openai
+markdown
+streamlit-option-menu
+streamlit-lottie
+streamlit-extras
